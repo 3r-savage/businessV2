@@ -6,7 +6,7 @@
 
 <body>
     <h1>Test SQL injection</h1>
-    <form action="select_injection_solution.php" method="GET">
+    <form action="select_injection_test.php" method="GET">
 
         <input type="text" placeholder="Enter Customer ID" name="CustomerID">
 
